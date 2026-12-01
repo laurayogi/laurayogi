@@ -16,7 +16,7 @@ Brand guidelines usually live in a PDF that people rarely open and AI tools neve
 - **What it does:** Claude and Lovable can pull Circlemakers' colors, typography, voice and tone, and services on demand, and check any color against our palette.
 - **Tools:** MCP (Model Context Protocol), Claude, Lovable
 - **Status:** In use at Circlemakers. Now selling the same setup to clients.
-- **Link:** [Visit the Brand Hub](https://cs-brand-connector.lovable.app/)
+- **Link:** [Visit the Brand Hub](https://circlemakers-studio-brand-hub.lovable.app/)
 
 <img width="1406" height="1239" alt="circlemakersstudio-brandhub-png" src="https://github.com/user-attachments/assets/05f47b27-27e4-46e7-b12c-6cf55f0f9fa2" />
 
